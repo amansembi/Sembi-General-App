@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Expo: Start & Debug (Web)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:8082",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "name": "Expo: Attach to Metro",
+      "type": "node",
+      "request": "attach",
+      "port": 8081,
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}
